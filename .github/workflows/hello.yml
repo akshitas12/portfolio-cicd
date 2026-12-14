@@ -1,0 +1,19 @@
+name: Hello Workflow
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  say-hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print a greeting
+        run: echo "Hello from GitHub Actions!"
+
+      - name: Show who triggered this
+        run: echo "Triggered by ${{ github.actor }} on branch ${{ github.ref_name }}"
+
+      - name: List the runner's files
+        run: ls -la
