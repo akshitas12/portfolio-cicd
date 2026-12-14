@@ -1,0 +1,61 @@
+:root {
+  --bg: #ffffff;
+  --text: #222222;
+  --accent: #2563eb;
+  --card: #f3f4f6;
+}
+
+body.dark {
+  --bg: #111827;
+  --text: #f3f4f6;
+  --accent: #60a5fa;
+  --card: #1f2937;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  margin: 0;
+  line-height: 1.6;
+}
+
+header {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: var(--card);
+}
+
+h1, h2 {
+  color: var(--accent);
+}
+
+main {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+section {
+  margin-bottom: 30px;
+}
+
+button {
+  background-color: var(--accent);
+  color: #ffffff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: var(--card);
+}
