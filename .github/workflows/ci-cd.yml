@@ -19,7 +19,7 @@ jobs:
           node-version: 22
 
       - name: Show files on the runner
-      run: ls -la
+        run: ls -la
 
       - name: Run validation tests
         run: node tests/validate.js
